@@ -3,6 +3,45 @@
   "issueSize": 3,
   "issues": [
     {
+      "date": "2026-11-30",
+      "label": "November 30, 2026",
+      "items": [
+        {
+          "number": "01",
+          "title": "Holthinrichs Marks Ten Years with Four Hand-Engraved Dials",
+          "summary": "Dutch independent Holthinrichs marks its tenth anniversary with four Signature Ornament Heritage editions, pairing its cushion-shaped case with dials hand-engraved by Camille Jean-Mairet. Each edition is limited to 25 pieces.",
+          "sources": [
+            {
+              "name": "Hodinkee",
+              "url": "https://www.hodinkee.com/articles/holthinrichs-signature-ornament-hand-engraved"
+            }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Hamilton Marks 15 Years with Air Zermatt in Forged Carbon",
+          "summary": "Hamilton marks 15 years with Swiss air-rescue operator Air Zermatt with a forged-carbon Khaki Pilot GMT. Its automatic movement lets travellers adjust the local hour hand independently while keeping home time on display.",
+          "sources": [
+            {
+              "name": "Watch Advice",
+              "url": "https://www.watchadvice.com.au/87835/hamilton-2026-khaki-pilot-gmt-zermatt/"
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "TimeForArt Brings 26 Unique Watches to Phillips New York",
+          "summary": "Phillips will auction 26 unique watches in a dedicated TimeForArt session in New York on December 5. Proceeds, including the buyer’s premium, will support Swiss Institute’s contemporary art programmes.",
+          "sources": [
+            {
+              "name": "Phillips",
+              "url": "https://www.phillips.com/zh/article/timeforart-is-back"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-26",
       "label": "November 26, 2026",
       "items": [
