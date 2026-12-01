@@ -3,6 +3,45 @@
   "issueSize": 3,
   "issues": [
     {
+      "date": "2026-12-01",
+      "label": "December 1, 2026",
+      "items": [
+        {
+          "number": "01",
+          "title": "Jaeger-LeCoultre Pairs Pink Gold with a Textured Reverso Dial",
+          "summary": "Jaeger-LeCoultre’s Reverso Classic Monoface Small Seconds pairs a 40.1 × 24.4 mm reversible case in 18-karat pink gold with a geometric dial texture and blued hands. It is powered by the manufacture’s hand-wound Calibre 822.",
+          "sources": [
+            {
+              "name": "Jaeger-LeCoultre",
+              "url": "https://www.jaeger-lecoultre.com/us-en/watches/reverso/reverso-classic/reverso-classic-q3862520"
+            }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "A Unique Louis Cottier Patek Philippe Leads Christie’s New York Sale",
+          "summary": "Christie’s will offer a unique Patek Philippe dual-time wristwatch by Louis Cottier, reference 3452/1, at its December 4 New York auction. The watch dates to circa 1961 and carries a pre-sale estimate of US$800,000 to US$1.6 million.",
+          "sources": [
+            {
+              "name": "Christie’s",
+              "url": "https://press.christies.com/christies-presents-important-watches-during-new-york-luxury-week/"
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Mermont Gives Its Single-Hand La Parfaite Three New Dials",
+          "summary": "Geneva independent Mermont introduces three dial variants for its 2027 La Parfaite, retaining the platinum case and single-hand display. The Noir Boréal dial shifts from black to purple as it catches the light.",
+          "sources": [
+            {
+              "name": "SJX Watches",
+              "url": "https://watchesbysjx.com/2026/11/mermont-la-parfaite.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "label": "November 30, 2026",
       "items": [
