@@ -3,6 +3,45 @@
   "issueSize": 3,
   "issues": [
     {
+      "date": "2026-12-07",
+      "label": "December 7, 2026",
+      "items": [
+        {
+          "number": "01",
+          "title": "A. Lange & Söhne Introduces the Odysseus in Platinum",
+          "summary": "A. Lange & Söhne introduces a platinum Odysseus with a 40.5 mm case, L155.1 DATOMATIC automatic movement and a rubber strap with an adjustable platinum folding clasp. The edition is limited to 250 pieces.",
+          "sources": [
+            {
+              "name": "Hodinkee",
+              "url": "https://www.hodinkee.com/articles/a-lange-and-sohne-odysseus-platinum"
+            }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Vacheron Constantin Unveils the Acanthus Leaves Grand Complication",
+          "summary": "Vacheron Constantin’s unique double-sided Les Cabinotiers wristwatch combines 15 complications, including a minute repeater, tourbillon, perpetual calendar and astronomical displays, in a hand-engraved white gold case.",
+          "sources": [
+            {
+              "name": "Monochrome Watches",
+              "url": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/"
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Marteau & Co. Presents an Exclusive Patek Philippe Auction",
+          "summary": "Marteau & Co. presents a dedicated sale of 23 rare Patek Philippe watches, including an early Nautilus 3700, a platinum 3970 perpetual calendar chronograph and a Tiffany-signed Calatrava 5196.",
+          "sources": [
+            {
+              "name": "Time+Tide",
+              "url": "https://timeandtidewatches.com/marteau-patek-philippe-auction-friday-wind-down/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "label": "December 1, 2026",
       "items": [
