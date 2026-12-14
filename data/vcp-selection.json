@@ -3,6 +3,45 @@
   "issueSize": 3,
   "issues": [
     {
+      "date": "2026-12-14",
+      "label": "December 14, 2026",
+      "items": [
+        {
+          "number": "01",
+          "title": "Omega Restores Its Extract from the Archives Service",
+          "summary": "Omega has restored its Extract from the Archives service. Owners of eligible watches at least 10 years old can request an official record with details such as the production date and original delivery market.",
+          "sources": [
+            {
+              "name": "Fratello",
+              "url": "https://www.fratellowatches.com/omega-brings-back-the-extract-from-the-archives-service/"
+            }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Vacheron Constantin Pairs Pink Gold with Green on the Overseas Skeleton Perpetual Calendar",
+          "summary": "Vacheron Constantin pairs an 18K pink gold case with green calendar subdials on its Overseas Perpetual Calendar Ultra-Thin Skeleton. The 41.5 mm case measures 8.1 mm thick and houses an openworked automatic calibre.",
+          "sources": [
+            {
+              "name": "Vacheron Constantin",
+              "url": "https://www.vacheron-constantin.com/gb/en/collections/overseas/4300v-220r-h190.html"
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Rolex Expands Its Bahamas Presence with a Baha Mar Boutique",
+          "summary": "Authorised Rolex retailer John Bull has opened an approximately 186-square-metre boutique at the Baha Mar resort in Nassau. It is John Bull’s second dedicated Rolex boutique in The Bahamas.",
+          "sources": [
+            {
+              "name": "WatchPro",
+              "url": "https://www.watchpro.com/john-bull-opens-bahamas-resort-rolex-store/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "label": "December 7, 2026",
       "items": [
