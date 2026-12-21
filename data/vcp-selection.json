@@ -3,6 +3,45 @@
   "issueSize": 3,
   "issues": [
     {
+      "date": "2026-12-21",
+      "label": "December 21, 2026",
+      "items": [
+        {
+          "number": "01",
+          "title": "Breitling Gives the Navitimer B01 a Green-and-Gold Treatment",
+          "summary": "Breitling’s Navitimer B01 Chronograph 43 for Watches of Switzerland pairs a green dial with a 43 mm steel and 18K yellow gold case and a matching five-link bracelet. It is powered by the B01 automatic chronograph calibre.",
+          "sources": [
+            {
+              "name": "Hodinkee",
+              "url": "https://www.hodinkee.com/articles/breitling-launches-new-navitimers-with-watches-of-switzerland-exclusive"
+            }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Minerva Explores Two Takes on the ExoTourbillon",
+          "summary": "Minerva marks its return as a standalone brand with two ExoTourbillon editions: an openworked model and a yellow gold version with an olive-green dial. Each is limited to 18 pieces and places the balance wheel outside the rotating cage.",
+          "sources": [
+            {
+              "name": "Monochrome Watches",
+              "url": "https://monochrome-watches.com/minerva-ceo-laurent-lecamp-on-the-new-exotourbillon-models-video-in-depth/"
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Chanel Pairs Diamonds with a Tourbillon and Jumping Hours",
+          "summary": "Chanel integrates diamonds into the blue ceramic J12 Bleu Diamond Tourbillon. The Monsieur de Chanel takes a different approach with a diamond-set dial, jumping hours and retrograde minutes.",
+          "sources": [
+            {
+              "name": "Time+Tide",
+              "url": "https://timeandtidewatches.com/chanel-j12-bleu-diamond-monsieur-de-chanel-hands-on/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "label": "December 14, 2026",
       "items": [
