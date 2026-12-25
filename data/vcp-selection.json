@@ -3,6 +3,45 @@
   "issueSize": 3,
   "issues": [
     {
+      "date": "2026-12-25",
+      "label": "December 25, 2026",
+      "items": [
+        {
+          "number": "01",
+          "title": "How Breguet’s Expérimentale 1 Uses a Magnetic Escapement",
+          "summary": "In its year-end review, Hodinkee revisits the Expérimentale 1, introduced for Breguet’s 250th anniversary. The article explains its magnetic escapement and traces earlier experiments with magnetic escapements in Hamilton pocket-watch movements.",
+          "sources": [
+            {
+              "name": "Hodinkee",
+              "url": "https://www.hodinkee.com/articles/hands-on-breguet-experimentale-1"
+            }
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Longines’ Redesigned HydroConquest Leads Its 2026 Lineup",
+          "summary": "Time+Tide picks the redesigned HydroConquest as its standout Longines release of 2026. The dive watch comes in 39 mm and 42 mm sizes, both under 12 mm thick.",
+          "sources": [
+            {
+              "name": "Time+Tide",
+              "url": "https://timeandtidewatches.com/top-5-longines-watches-launched-in-2026-lists/"
+            }
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Inside the Patek Philippe Museum",
+          "summary": "Monochrome Watches visits the Patek Philippe Museum in Geneva, where approximately 2,500 timepieces and related objects span five centuries of watchmaking. The collection also traces Patek Philippe’s own production since 1839.",
+          "sources": [
+            {
+              "name": "Monochrome Watches",
+              "url": "https://monochrome-watches.com/inside-the-patek-philippe-museum-video/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "label": "December 21, 2026",
       "items": [
